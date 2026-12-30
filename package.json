@@ -1,0 +1,1 @@
+{ "name": "neraca-daya-upk-flores", "version": "1.0.0", "private": true, "engines": { "node": ">=20" }, "scripts": { "lokal": "LOKAL=1 node lokal.js" }, "dependencies": { "pg": "^8.13.0" } }
